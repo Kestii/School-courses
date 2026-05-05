@@ -1,0 +1,13 @@
+perftest beacon_info 20 5000 10;30;100;300;1000;3000;10000;30000
+perftest change_name;change_color 20 5000 10;30;100;300;1000;3000;10000;30000
+perftest random_fibres;remove_fibre;fibres 20 1000 10;30;100;300;1000;3000;10000;30000
+perftest path_inbeam_longest 20 5000 10;30;100;300;1000;3000;10000;30000
+perftest min_brightness;max_brightness;extra_add 20 500 10;30;100;300;1000;3000;10000;30000
+perftest path_outbeam 20 5000 10;30;100;300;1000;3000;10000;30000
+perftest route_any 20 1000 10;30;100;300;1000;3000;10000;30000
+perftest route_fastest 20 1000 10;30;100;300;1000
+perftest route_fibre_cycle 20 1000 10;30;100;300;1000;3000;10000
+
+
+
+perftest route_fibre_cycle 20 1000 10;30;100;300;1000

@@ -1,0 +1,60 @@
+Instructions for using the program flashcards_gui
+
+- 
+
+1. LOADING DECKS FROM A FILE
+   - Type the filename (e.g. "decks.txt") into the command line input
+     field at the top of the window.
+   - Press "Enter" to load the file.
+   - The decks from the file will appear in the deck list on the left.
+   - The file must be located in the working directory.
+   - The file must have the following structure:
+"Deck name";"number of fields"
+"Field1";"Field2"
+"definition1";"definition2"
+
+for example:
+Weekdays;4
+EN;FI;FR;Latin
+Monday;Maanantai;Lundi;Dies Lunae
+ 
+2. VIEWING DECKS AND CARDS
+   - All added decks are shown in the deck list on the left
+   - Click a deck to view its cards in the card list on the right.
+ 
+3. ADDING A NEW DECK VIA UI
+   - Type the deck name into the "Enter the decks name" field.
+   - Type the field types separated by spaces into the "Enter the field types separated by ' '" field.
+   - Clic "Add new deck" to add the deck.
+ 
+4. REMOVING A DECK
+   - Click the deck you want to remove in the deck list.
+   - Click "Remove selected deck".
+ 
+5. ADDING A CARD TO A DECK
+   - Click the deck you want to add a card to in the deck list.
+   - The CardWidget at the bottom will show input fields matching
+     the deck's field types.
+   - Type the values into the input fields.
+   - Press "add_card" to add the card.
+ 
+6. REMOVING A CARD
+   - Click the deck containing the card in the deck list.
+   - Click the card you want to remove in the card list.
+   - Press "Remove selected card".
+ 
+
+7. STUDYING A CARD (FLIP CARD)
+   - Click a deck in the deck list to show its cards.
+   - Click a card in the card list to open it in the CardWidget.
+   - The CardWidget will show the card's fields as input fields.
+   - Press the "Show [field name]" button to flip through the
+     card's definitions one field at a time.
+   - The current definition is shown as a label next to the button.
+   - Pressing the button cycles through all fields in order.
+ 
+8. QUITTING
+   - Press the "Quit" button to close the program.
+
+
+

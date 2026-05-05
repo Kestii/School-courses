@@ -1,0 +1,20 @@
+# A operations
+clear_beacons
+beacon_count
+read "example-beacons.txt"
+beacon_count
+beacon_info M1
+sort_alpha
+min_brightness
+max_brightness
+sort_brightness
+change_name M1 Indigo
+find_beacons Indigo
+read "example-lightbeams.txt"
+lightsources M2
+path_outbeam R1
+# B operations
+path_inbeam_longest B2
+total_color B2
+clear_fibres
+read "example-fibres.txt"
